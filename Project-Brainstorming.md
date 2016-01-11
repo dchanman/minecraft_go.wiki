@@ -16,3 +16,4 @@ Stats can be transmitted to the phone such as:
 * GPS tags customer data so that food truck owner knows location-based stats on their food truck
 * Display on LCD displays which orders are available
 * Bluetooth to phone/tablet app allows cooks/chefs to take orders and indicate when they're done
+* Database stored on SD Card
