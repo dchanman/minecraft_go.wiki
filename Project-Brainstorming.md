@@ -10,3 +10,7 @@ Stats can be transmitted to the phone such as:
 * Maximum height
 * Total distance thrown
 * Number of tosses
+
+# Food Cart Stats and Ordering System
+* Touch screen menu for customers to order
+* GPS tags customer data so that food truck owner knows location-based stats on their food truck
