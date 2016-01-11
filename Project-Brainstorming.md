@@ -13,7 +13,7 @@ Stats can be transmitted to the phone such as:
 
 # Food Cart Stats and Ordering System
 
-![](http://smartblogs.com/wp-content/uploads/2012/06/foodtruck.jpg)
+<img src="http://smartblogs.com/wp-content/uploads/2012/06/foodtruck.jpg" width="200">
 
 * Touch screen menu for customers to order
 * GPS tags customer data so that food truck owner knows location-based stats on their food truck
