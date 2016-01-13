@@ -47,7 +47,11 @@ This is incentive for younger kids who love Minecraft to go outdoors and explore
 * Game development
 * Webserver development
 
-
+Pros | Cons
+---|---
+Fun | Different game modes can be complicated
+Thoroughly uses the GPS and Touchscreen | Can cause kids to run away
+Competition | Creates crowds in unexpected places
 
 ---
 
@@ -64,3 +68,9 @@ We can provide a suite of tools for food trucks including:
 
 ## Target Audience
 Food truck owners and their customers
+
+Pros | Cons
+---|---
+Simple, uses all components | Not as fun as Minecraft
+Clear requirements | Seriously, not as fun
+Useful for businesses | 
