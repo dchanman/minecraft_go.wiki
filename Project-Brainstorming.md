@@ -20,3 +20,17 @@ Stats can be transmitted to the phone such as:
 * Display on LCD displays which orders are available
 * Bluetooth to phone/tablet app allows cooks/chefs to take orders and indicate when they're done
 * Database stored on SD Card
+
+# BB-8
+
+# Remote Control Andy
+Full touch features
+
+# Home Tracking
+* Figure out when you're coming home
+* Unlock your doors, etc, keyless entry
+
+# Location based encryption
+
+# Fallout 4
+
