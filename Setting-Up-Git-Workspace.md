@@ -53,7 +53,7 @@ If you run the above 4 commands, your previous work would be saved on a local br
 * Build the BSP by right clicking on minecraft_go_bsp -> Nios II -> Generate BSP
 * (**this will probably fail, see below**) Compile the C code by right clicking on minecraft_go -> Build Project 
 
-**If you run into errors with `alt_sys_init.c`, you need to change the device header!**  
+**If you run into errors with `alt_sys_init.c`, open up that file and change the #include!**  
 For some reason, Quartus keeps autogenerating the wrong header. Change the following line:
 ```c
 #include "Altera_UP_SD_Card_Avalon_Interface.h"
