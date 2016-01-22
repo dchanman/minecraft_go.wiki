@@ -17,14 +17,50 @@ If you run the above 4 commands, your previous work would be saved on a local br
 
 ### Importing the project
 * Open existing project
-* Find and open `minecraft_go_hw/NIOS_II_System.qpf`
+* Find and open `minecraft_go/NIOS_II_System.qpf`
 
 ### Generating QSys
 * Go to Tools/Qsys
-* Open the file `minecraft_go_hw/nios_system.qsys`
+* Open the file `minecraft_go/nios_system.qsys`
 * Click on the Generation tab and click the Generate button
 * Close Qsys after it completes
 
 ### Compiling the hardware
 * Compile Quartus like you usually do (Processing -> Start Compilation)
 * This will take 3-7 minutes
+
+# Setting up software on Eclipse
+
+### Importing the projects
+* Open up Eclipse from Tools -> Nios II Software Build Tools for Eclipse
+* Choose minecraft_go/software as the workspace directory
+
+### Importing C Sources
+* Click File -> Import
+ * Expand `Nios II Software Build Tools Project`
+ * Click `Import Custom Makefile for Nios II Software Build Tools Project`
+ * Set the location to be `minecraft_go/software/minecraft_go`
+ * Name the project `minecraft_go`
+
+### Importing BSP
+* Click File -> Import again
+ * Expand `Nios II Software Build Tools Project`
+ * This time, click `Import Nios II Software Build Tools Project`
+ * Set the location to be `minecraft_go/software/minecraft_go_bsp`
+ * Name the project `minecraft_go_bsp`
+
+### Compiling
+* Build the BSP by right clicking on minecraft_go_bsp -> Nios II -> Generate BSP
+* Compile the C code by right clicking on minecraft_go -> Build Project 
+
+**If you run into errors with `alt_sys_init.c`, you need to change the device header!**  
+For some reason, Quartus keeps autogenerating the wrong header. Change the following line:
+```c
+#include "Altera_UP_SD_Card_Avalon_Interface.h"
+```
+to
+```c
+#include "altera_up_sd_card_avalon_interface.h"
+```
+The lower-case will fix it.
+
