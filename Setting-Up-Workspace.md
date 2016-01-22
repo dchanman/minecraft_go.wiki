@@ -39,19 +39,19 @@ If you run the above 4 commands, your previous work would be saved on a local br
 * Click File -> Import
  * Expand `Nios II Software Build Tools Project`
  * Click `Import Custom Makefile for Nios II Software Build Tools Project`
- * Set the location to be `minecraft_go/software/minecraft_go`
- * Name the project `minecraft_go`
+ * Set the location to be `minecraft_go/software/mc_go`
+ * Name the project `mc_go`
 
 ### Importing BSP
 * Click File -> Import again
  * Expand `Nios II Software Build Tools Project`
  * This time, click `Import Nios II Software Build Tools Project`
- * Set the location to be `minecraft_go/software/minecraft_go_bsp`
- * Name the project `minecraft_go_bsp`
+ * Set the location to be `minecraft_go/software/mc_go_bsp`
+ * Name the project `mc_go_bsp`
 
 ### Compiling
-* Build the BSP by right clicking on minecraft_go_bsp -> Nios II -> Generate BSP
-* (**this will probably fail, see below**) Compile the C code by right clicking on minecraft_go -> Build Project 
+* Build the BSP by right clicking on mc_go_bsp -> Nios II -> Generate BSP
+* (**this will probably fail, see below**) Compile the C code by right clicking on mc_go -> Build Project 
 
 **If you run into errors with `alt_sys_init.c`, open up that file and change the #include!**  
 For some reason, Quartus keeps autogenerating the wrong header. Change the following line:
@@ -63,4 +63,8 @@ to
 #include "altera_up_sd_card_avalon_interface.h"
 ```
 The lower-case will fix it.
+
+# HEY DON'T DO THE FOLLOWING
+* **DON'T SUBMIT `mc_go_bsp/alt_sys_init.c` INTO GIT**
+* **DON'T SUBMIT `mc_go_bsp/settings.bsp` INTO GIT**
 
