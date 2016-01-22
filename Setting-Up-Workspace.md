@@ -16,7 +16,8 @@ If you run the above 4 commands, your previous work would be saved on a local br
 # Setting up hardware on Quartus II
 
 ### Importing the project
-* Open existing project
+* Open Quartus II
+* Select `Open existing project`
 * Find and open `minecraft_go/NIOS_II_System.qpf`
 
 ### Generating QSys
