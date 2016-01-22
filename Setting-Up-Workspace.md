@@ -68,3 +68,5 @@ The lower-case will fix it.
 * **DON'T SUBMIT `mc_go_bsp/alt_sys_init.c` INTO GIT**
 * **DON'T SUBMIT `mc_go_bsp/settings.bsp` INTO GIT**
 
+When you generate your BSP, these files will get changed with a timestamp. There's no way to gitignore these files. Just don't check them in with your commits.
+
