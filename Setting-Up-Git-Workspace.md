@@ -51,7 +51,7 @@ If you run the above 4 commands, your previous work would be saved on a local br
 
 ### Compiling
 * Build the BSP by right clicking on minecraft_go_bsp -> Nios II -> Generate BSP
-* Compile the C code by right clicking on minecraft_go -> Build Project 
+* (**this will probably fail, see below**) Compile the C code by right clicking on minecraft_go -> Build Project 
 
 **If you run into errors with `alt_sys_init.c`, you need to change the device header!**  
 For some reason, Quartus keeps autogenerating the wrong header. Change the following line:
